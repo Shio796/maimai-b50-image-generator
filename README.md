@@ -144,7 +144,7 @@ source | "diving_fish", "diving_fish_local"
 
 ## 许可证
 
-此项目使用[**MIT**许可证](./LICENSE)。
+此项目使用[**MIT-NC**许可证](./LICENSE)。
 
 ## 版本日志
 
